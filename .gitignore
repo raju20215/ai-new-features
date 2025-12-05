@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Log files
+*.log
+logs/
+log/
+*.out
+*.err
+
+# Model and data files
+backend/catboost_info/
+backend/predictive_analysis/uploads/
+backend/predictive_analysis/history/
+backend/predictive_analysis/models/
+backend/analyzer/uploads/
+backend/analyzer/history/
+frontend/src/analyzer-history/
+frontend/analyzer-uploads/
+*.pkl
+*.joblib
+*.json
