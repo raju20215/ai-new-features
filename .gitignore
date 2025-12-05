@@ -1,0 +1,67 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+logs/
+log/
+*.out
+*.err
+
+# Environment variables
+.env
+.env.local
+
+# Uploads and temporary files
+backend/uploads/
+backend/temp/
+backend/history/
+backend/business_module/uploads/
+backend/contract_module/uploads/
+uploads/
+temp/
+
+# Model and data files
+backend/catboost_info/
+backend/predictive_analysis/uploads/
+backend/predictive_analysis/history/
+backend/predictive_analysis/models/
+backend/analyzer/uploads/
+backend/analyzer/history/
+frontend/src/analyzer-history/
+frontend/analyzer-uploads/
+*.pkl
+*.joblib
+*.json
+*.h5
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node modules
+node_modules/
+
+# Distribution
+dist/
+build/
+*.egg-info/
